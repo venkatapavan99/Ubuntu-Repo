@@ -1,0 +1,9 @@
+Package: myprinter-driver
+Version: 1.0
+Section: utils
+Priority: optional
+Architecture: amd64
+Maintainer: Pavan <pavan@example.com>
+Depends: libc6 (>= 2.27), cups
+Description: MyPrinter 2000 CUPS driver
+ CUPS filter and PPD for MyPrinter 2000.
